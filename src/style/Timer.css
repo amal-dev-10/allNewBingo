@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=DotGothic16&family=Nunito+Sans:opsz,wght@6..12,200;6..12,300;6..12,400;6..12,500;6..12,600&family=Parisienne&display=swap');
+
+.timerDiv{
+    border-left: 3px solid rgb(255, 255, 255);
+    border-right: 3px solid rgb(255, 255, 255);
+    padding: 4px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+
+.timerSpan{
+    text-align: center;
+    color: white;
+    font-family: 'DotGothic16', sans-serif;
+    font-size: small;
+    position: relative;
+    letter-spacing: 2px;
+    font-weight: 500;
+}
+
+.timerDesign{
+    height: 12px;
+    width: 3.5px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 5px;
+    position: absolute;
+    margin: auto;
+}
+
+.timerDesignLeft{
+    left: -12px;
+    top: 0;
+    bottom: 0;
+    transform: rotate(90deg);
+}
+
+.timerDesignRight{
+    right: -12px;
+    top: 0;
+    bottom: 0;
+    transform: rotate(90deg);
+}

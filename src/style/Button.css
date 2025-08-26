@@ -1,0 +1,39 @@
+.button{
+    position: relative;
+    border: 3px solid white;
+    padding: 5px;
+    border-radius: 5px;
+    color: white;
+    font-size: large;
+    border-left: 0px solid transparent;
+    border-right: 0px solid transparent;
+    cursor: pointer;
+}
+
+.button:hover{
+    background-image: linear-gradient(90deg, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0))
+}
+
+.buttonDesign1{
+    width: 30%;
+    position: absolute;
+    top: -6px;
+    left: 0;
+    right: 0;
+    border-right: 6px solid transparent;
+    border-left: 6px solid transparent;
+    border-bottom: 6px solid rgb(245, 245, 245);
+    margin: auto;
+}
+
+.buttonDesign2{
+    width: 30%;
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+    right: 0;
+    border-right: 6px solid transparent;
+    border-left: 6px solid transparent;
+    border-top: 6px solid rgb(245, 245, 245);
+    margin: auto;
+}

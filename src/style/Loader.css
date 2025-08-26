@@ -1,0 +1,29 @@
+.loaderDiv{
+    position: fixed;
+    height: 100vh;
+    width: 100vw;
+    z-index: 99;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 0;
+    background-color: #040404af;
+}
+
+.loader{
+    height: 50px;
+    width: 50px;
+    border: 1px solid #ffffff;
+    border-radius: 2px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.loader .cell{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #ffffff;
+}
+
+  

@@ -1,0 +1,23 @@
+/* Styles for the cross mark */
+.cross-mark {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+  
+  .line {
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    transform-origin: center;
+  }
+  
+  .line:first-child {
+    transform: rotate(45deg);
+  }
+  
+  .line:last-child {
+    transform: rotate(-45deg);
+  }
+  

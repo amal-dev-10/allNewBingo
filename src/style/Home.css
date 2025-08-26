@@ -1,0 +1,423 @@
+@import url('https://fonts.googleapis.com/css2?family=DotGothic16&family=Nunito+Sans:opsz,wght@6..12,200;6..12,300;6..12,400;6..12,500;6..12,600&family=Parisienne&display=swap');
+
+.main{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    height: 80%;
+    width: 80%;
+    gap: 10px;
+}
+
+.topBar{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    height: 10%;
+    width: 100%;
+}
+
+.bottomMain{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    width: 100%;
+    gap: 2px;
+}
+
+.leftNav{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    width: 10%;
+    height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+    gap: 5px;
+}
+
+.mainContent{
+    flex: 1;
+    height: 100%;
+}
+
+.navMenu{
+    position: relative;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    width: calc(100% - 10px);
+    height: 30%;
+    cursor: pointer;
+    flex: 1;
+}
+
+.caret{
+    position: absolute;
+    right: -10px;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+    top: calc(50% - 10px)
+    
+}
+
+.navMenu .menuName{
+    transform: rotate(270deg);
+    color: white;
+    font-size: large;
+    font-weight: 600;
+}
+
+.menuActive.caret{
+    border-left: 10px solid rgba(0, 0, 0, 0.204);
+}
+
+.menuActive.navMenu{
+    background-color: rgba(0, 0, 0, 0.204);
+}
+
+.navMenu:hover{
+    background-color: rgba(0, 0, 0, 0.204);
+}
+
+.topBarLeft .menuSelectedTitle{
+    font-size: 45px;
+    font-weight: 700;
+    color: rgb(0, 0, 0);
+    text-shadow: -1px 1px 0 #e8e8e8, 
+                1px 1px 0 #e8e8e8, 
+                1px -1px 0 #e8e8e8, 
+                -1px -1px 0 #e8e8e8; 
+    letter-spacing: 2px;
+}
+
+.navMenu .iconSpan{
+    font-size: 200%;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mainContent .play{
+    position: relative;
+    flex: 1;
+    background-color: rgba(0, 0, 0, 0.204);
+    height: 100%;
+}
+
+.layOutDiv{
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: auto;
+}
+
+.playContentTitle{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    font-size: calc(100vw/16.5);
+    font-weight: 700;
+    -webkit-background-clip: text; 
+    background-clip: text;
+    color: transparent;
+    background-color: rgba(0, 0, 0, 0.156);
+    text-align: center;
+    height: fit-content;
+    width: fit-content;
+    margin: auto;
+}
+
+.playContainer{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+    height: 100%;
+    width: 100%;
+    transition: 1.2s ease-in-out;
+}
+
+.play .inputView{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+    padding: 10px 0;
+}
+
+/* player item modal */
+
+.playeritemsModal{
+    position: relative;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 5px;
+    background-color: rgba(0, 0, 0, 0.167);
+    border-radius: 20px;
+    min-width: 110px;
+    box-shadow: 2px 2px 10px 3px rgba(0, 0, 0, 0.036);
+    padding-right: 10px;
+}
+
+.playeritemsModal .value{
+    padding: 3px;
+    border-radius: 20px;
+    background-color: rgba(0, 0, 0, 0.225);
+    color: white;
+    font-size: small;
+    min-width: 80px;
+}
+
+.playeritemsModal .itemIcon{
+    position: absolute;
+    background-image: url('../../public/coins.png');
+    height: 30px;
+    width: 40px;
+    object-fit: contain;
+    background-repeat: no-repeat;
+    background-size: contain;
+    left: -10px;
+}
+
+.playeritemsModal .itemButton{
+    border-radius: 2px;
+    background-color: rgba(255, 255, 255, 0.481);
+    height: 20px;
+    width: 20px;
+    position: absolute;
+    right: -10px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.itemButton:hover{
+    transform: scale(1.1, 1.1);
+}
+
+.play .option{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid rgb(34, 34, 34);
+    height: 100px;
+    width: 70px;
+    color: white;
+    cursor: pointer;
+}
+
+.play .noImgSpan{
+    font-size: x-small;
+    color: rgb(215, 215, 215);
+}
+
+.play .profileImage{
+    object-fit: cover;
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 100%;
+    width: 100%;
+}
+
+.play .divider{
+    height: 8px;
+    background-color: rgba(0, 0, 0, 0.41);
+    border-radius: 10px;
+    width: 40%;
+}
+
+.statsView{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    flex: 1;
+    padding: 10px 3px 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.play .recentTitle{
+    font-size: medium;
+    text-align: left;
+    width: 100%;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.statsView .statCard{
+    width: 100%;
+    padding: 5px;
+    background-color: #0000003d;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    border-radius: 5px;
+    box-shadow: 2px 2px 10px 3px rgba(0, 0, 0, 0.036);
+}
+
+.statCard.lost{
+    border-left: 3px solid transparent;
+}
+
+.statCard.won{
+    border-left: 3px solid gold;
+}
+
+.statCard .detailView{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+}
+
+.statCard .cardSectionTitle{
+    font-size: x-small;
+    color: gold;
+}
+
+.statsView .recentTitle{
+    font-size: large;
+    color: white;
+}
+
+.statCard .detailValue{
+    font-family: 'DotGothic16', sans-serif;
+    letter-spacing: 2px;
+    font-size: small;
+}
+
+.play .common{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 10px;
+}
+
+.play .commonStatsView{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+}
+
+.commonStatsView .commonStatCard{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    color: white;
+    background-color: #0000003d;
+    padding: 4px;
+    border-radius: 5px;
+    box-shadow: 2px 2px 10px 3px rgba(0, 0, 0, 0.036);
+    width: 50%;
+}
+
+.commonStatCard .commonStatTitle{
+    font-size: small;
+}
+
+.commonStatCard .commonStatValue{
+    text-align: center;
+    height: 100%;
+    width: 100%;
+    border-radius: 5px;
+    background-color: rgba(0, 0, 0, 0.293);
+    padding: 10px 15px;
+    font-family: 'DotGothic16', sans-serif;
+    letter-spacing: 2px;
+}
+
+.commonStatsView{
+    display: flex;
+}
+
+.play .viewMoreSpan{
+    font-size: small;
+    text-decoration: underline;
+    color: white;
+    width: 100%;
+    text-align: left;
+    cursor: pointer;
+}
+
+.viewMoreSpan:hover{
+    transform: scale(1.02, 1.02);
+}
+
+.actionsView{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1 1;
+    width: 100%;
+    justify-content: flex-start;
+}
+
+@media (max-width: 480px) {
+    .main{
+        height: 95%;
+    }
+  .bottomMain{
+    flex-direction: column;
+  }
+  .leftNav{
+    width: 100%;
+    height: fit-content;
+    flex-direction: row;
+  }
+  .leftNav .menuName{
+    transform: unset;
+  }
+  .leftNav .navMenu {
+    height: 100%;
+  }
+  .leftNav .caret{
+    display: none;
+  }
+  .mainContent{
+    flex: 1;
+    width: 100%;
+    /* overflow-y: auto; */
+    }
+    .mainContent .playContainer{
+        flex-direction: column;
+    }
+    .playContainer .play{
+        width: 100%;
+        height: fit-content;
+    }
+    .playContainer .play:nth-child(1){
+        flex: 0.4;
+    }
+    .menuSelectedTitle{
+        font-size: 30px !important;
+    }
+    .menuName{
+        font-size: medium;
+    }
+}

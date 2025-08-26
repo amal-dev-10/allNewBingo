@@ -1,0 +1,110 @@
+.authScreen{
+    background: linear-gradient(67deg, #202871 0%, #D57CD0 90%, #FAB4E8 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.designBackground{
+    background-image: url('../../public/loginImage.jpeg');
+    height: 80%;
+    width: 70%;
+    border-radius: 5px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    filter: blur(15px);
+}
+.content{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    position: fixed;
+    height: 80%;
+    width: 70%;
+}
+.content .top{
+    height: 10%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.content .bottom{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    width: 100%;
+}
+.createAccountDiv{
+    flex-direction: column;
+    gap: 15px;
+}
+
+.menuContainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60%;
+    height: 90%;
+    background-color: rgba(0, 0, 0, 0.245);
+    padding: 10px;
+    border-radius: 2px;
+    transition: 1.5s ease-in;
+}
+.menuDiv{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+    height: 100%;
+    width: 60%;
+}
+
+.menuDiv .menu{
+    height: 100%;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: aliceblue;
+    font-size: larger;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width: 200px;
+}
+
+.menu.active{
+    border-bottom: 3px solid #ffffff;
+}
+
+.menu:hover{
+    background-color: rgba(0, 0, 0, 0.245);
+    cursor: pointer;
+}
+
+.loginContainer, .anonymousContainer{
+    flex-direction: column;
+    gap: 15px;
+}
+
+@media screen and (max-width: 800px) {
+    .content, .designBackground{
+        width: 95%;
+    }
+    .menuContainer {
+      width: 70%;
+    }
+}
+
+@media screen and (max-width: 520px) {
+    .content, .designBackground{
+        width: 95%;
+    }
+    .menuContainer {
+      width: 100%;
+    }
+}

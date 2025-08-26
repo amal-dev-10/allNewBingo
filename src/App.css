@@ -36,3 +36,50 @@
     transform: rotate(360deg);
   }
 }
+
+.screen{
+  background: linear-gradient(67deg, #202871 0%, #D57CD0 90%, #FAB4E8 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.popUpContainer{
+  position: fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 99;
+  height: 100vh;
+  width: 100vw;
+}
+
+.contents .name{
+  font-size: small;
+}
+
+.contents .level{
+  color: green;
+  font-weight: 500;
+  font-size: x-small;
+}
+
+::-webkit-scrollbar {
+  width: 4px; /* Width of the scrollbar */
+}
+
+
+::-webkit-scrollbar-thumb {
+  background: #00000051; /* Color of the scrollbar thumb */
+  border-radius: 10px;
+}
+
+
+::-webkit-scrollbar-track {
+  background: #00000000; /* Color of the scrollbar track */
+}
+
+
+::-webkit-scrollbar-corner {
+  background: transparent; /* Color of the scrollbar corner */
+}
